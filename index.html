@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>formulaire1</title>
+</head>
+<body>
+    <style>
+        *{
+            font-family: Arial, Helvetica, sans-serif;
+            box-sizing: border-box;
+        }
+        body{
+            display: flex;
+            justify-content: center;
+            font-size: 1em;
+            background: rgb(206, 204, 204);
+        }
+        fieldset{
+            border: 1px;
+            border-radius: 40px;
+            max-height: 100vh;
+            max-width:20% ;
+            margin-top:3em ;
+        }
+        h1{
+            text-align: center;
+            color: blue;
+        }
+        input{
+            width: 290px;
+            height: 25px;
+        }
+        form{
+            background: white;
+            box-shadow: 15px;
+            padding: 20px;
+        }
+        button{
+            border: none;
+            color: white;
+            background: blue;
+            text-align: center;
+            width: 295px;
+            height: 30px;
+        }
+    </style>
+    <fieldset>
+        <form action="">
+            <h1>Formulaire</h1>
+            <label for="">Nom</label><br>
+            <input type="text"><br><br>
+            <label for="">Prenom</label><br>
+            <input type="text"><br><br>
+            <label for="">Email</label><br>
+            <input type="email"><br><br>
+            <label for="">Mot de passe</label><br>
+            <input type="password"><br><br>
+            <label for="">Confimer le mot de passe</label><br>
+            <input type="password"><br><br>
+            <button>S'inscrir</button>
+        </form>
+    </fieldset>
+</body>
+</html>
